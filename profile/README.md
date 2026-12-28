@@ -12,7 +12,6 @@ We build small, auditable systems in Rust and Go for engineering teams that want
 
 ## Open Source
 
-- **[code-watch](https://github.com/Boundtec/code-watch)** — Local guard that checks your machine before risky code runs (cloned repos, agent shell commands, installs, downloads).
 - **deliverd** *(launching January 2027, Apache-2.0)* — Local-first headless Rust daemon for ticket-to-PR coding agent pipelines.
 
 ---
