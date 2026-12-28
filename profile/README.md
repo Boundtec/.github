@@ -1,19 +1,27 @@
-# Boundtec
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/assets/banner-light.svg" />
+    <img alt="Boundtec — Local-first developer delivery tools and BYO-server infrastructure" src="profile/assets/banner-light.svg" width="100%" />
+  </picture>
+</p>
 
-**Local-first developer delivery tools and zero-lock-in BYO-server infrastructure.**
+We build small, auditable systems in **Rust** and **Go** for engineering teams that want automation without giving up control of their code, secrets, or servers.
 
-We build small, auditable systems in Rust and Go for engineering teams that want automation without giving up control of their code, secrets, or servers.
+### Engineering Principles
 
-## Principles
+- **Zero lock-in** — Your git repositories, your CI, your secret store, your servers.
+- **Deterministic guardrails over blind trust** — Verify agent claims and infrastructure state with real tools (`git`, `gh`, Helm, OS sandboxes).
+- **Safe defaults** — No silent auto-merges, no plaintext secrets in config, least-privilege execution.
 
-- **Zero lock-in:** Your git repositories, your CI, your secret store, your servers.
-- **Deterministic guardrails over blind trust:** Verify agent claims and infrastructure state with real tools (`git`, `gh`, Helm, OS sandboxes).
-- **Safe defaults:** No silent auto-merges, no plaintext secrets in config, least-privilege execution.
+### Open Source
 
-## Open Source
-
-- **deliverd** *(launching January 2027, Apache-2.0)* — Local-first headless Rust daemon for ticket-to-PR coding agent pipelines.
+| Project | Stack | Status | Description |
+|---|---|---|---|
+| **deliverd** | Rust · SQLite | Launching Jan 2027 (Apache-2.0) | Local-first headless daemon for ticket-to-PR coding agent pipelines. |
 
 ---
 
-[boundtec.co](https://boundtec.co)
+<p align="center">
+  <a href="https://boundtec.co">boundtec.co</a>
+</p>

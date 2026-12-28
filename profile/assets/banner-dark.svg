@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1120 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boundtec">
+  <defs>
+    <pattern id="g-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#242A37" opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="220" rx="16" fill="#0A0C11"/>
+  <rect width="1120" height="220" rx="16" fill="url(#g-dark)"/>
+  <rect x="1" y="1" width="1118" height="218" rx="15" fill="none" stroke="#242A37" stroke-width="2"/>
+
+  <!-- Official Boundtec B mark -->
+  <g transform="translate(56, 48) scale(1.28)">
+  <!-- Left spine [ -->
+  <path d="M6 6 H28 C25 11 22 14 16 14 V82 C22 82 25 85 28 90 H6 Z" fill="#007EFF"/>
+  <!-- Upper brace curve -->
+  <path d="M22 6 H30 C46 6 52 16 52 30 C52 40 55 44 61 48 C53 48 44 43 44 30 C44 19 38 14 26 14 Z" fill="#2BA8FF"/>
+  <!-- Lower brace curve -->
+  <path d="M61 48 C55 52 52 56 52 66 C52 80 46 90 30 90 H22 L26 82 C38 82 44 77 44 66 C44 53 53 48 61 48 Z" fill="#2040FF"/>
+  <!-- Semicolon upper dot -->
+  <circle cx="29" cy="31" r="7.2" fill="#007EFF"/>
+  <!-- Semicolon lower comma -->
+  <path d="M29 53 C33.2 53 36.2 56.2 36.2 60.4 C36.2 66.8 32.2 72.4 25.4 76 L21.8 71.2 C25.8 69.2 28.2 66.4 28.8 63.8 C25 63.6 22 60.8 22 57.2 C22 54.6 25.1 53 29 53 Z" fill="#2BA8FF"/>
+</g>
+
+  <!-- Wordmark + tagline -->
+  <text x="168" y="106" fill="#F1F5F9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="52" font-weight="800" letter-spacing="-0.03em">boundtec</text>
+  <text x="170" y="142" fill="#A0A9BB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="19" font-weight="500">Local-first developer delivery tools &amp; zero-lock-in BYO-server infrastructure.</text>
+
+  <!-- Right brand pills -->
+  <g transform="translate(796, 56)">
+    <rect width="268" height="36" rx="10" fill="#0E1C36" stroke="#2BA8FF" stroke-width="1.5"/>
+    <text x="134" y="23" text-anchor="middle" fill="#2BA8FF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">RUST · GO · APACHE-2.0</text>
+  </g>
+  <g transform="translate(796, 106)">
+    <rect width="268" height="36" rx="10" fill="#11141B" stroke="#242A37" stroke-width="1.5"/>
+    <text x="134" y="23" text-anchor="middle" fill="#A0A9BB" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="600">boundtec.co · Argentina</text>
+  </g>
+</svg>
